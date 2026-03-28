@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ODYSSEY — An Interactive Journey</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Mono:wght@400;700&family=Unbounded:wght@200;400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ─── CUSTOM CURSOR ─── -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ─── SCROLL PROGRESS BAR ─── -->
+  <div id="progress-bar"></div>
+
+  <!-- ─── STAR FIELD CANVAS ─── -->
+  <canvas id="starfield"></canvas>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav>
+    <div class="nav-logo">Odyssey</div>
+    <div class="nav-chapter" id="nav-chapter">Prologue</div>
+  </nav>
+
+
+  <!-- ════════════════════════════════════
+       HERO
+  ════════════════════════════════════ -->
+  <section id="hero">
+    <div class="parallax-orb orb-teal" style="width:600px;height:600px;top:-200px;left:-200px;"></div>
+    <div class="parallax-orb orb-pink" style="width:400px;height:400px;bottom:-100px;right:-100px;"></div>
+
+    <div class="hero-eyebrow">An Interactive Narrative Experience</div>
+    <h1 class="hero-title">Odyssey</h1>
+    <p class="hero-subtitle">
+      A journey through the cosmos of human ambition — from the first spark of curiosity
+      to the infinite horizon beyond.
+    </p>
+
+    <div class="scroll-indicator">
+      <span>Begin</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ─── MARQUEE STRIP ─── -->
+  <div class="h-scroll-wrapper">
+    <div class="h-scroll-track">
+      <span class="marquee-item">Departure <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Void      <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Discovery <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Revelation<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Return    <span class="marquee-dot"></span></span>
+      <!-- Duplicated for seamless loop -->
+      <span class="marquee-item">Departure <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Void      <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Discovery <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Revelation<span class="marquee-dot"></span></span>
+      <span class="marquee-item">Return    <span class="marquee-dot"></span></span>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════
+       CHAPTER I — THE DEPARTURE
+  ════════════════════════════════════ -->
+  <section id="chapter1" data-chapter="Chapter I — Departure">
+    <div class="chapter-header">Chapter One</div>
+    <div class="parallax-orb orb-teal" style="width:500px;height:500px;top:10%;right:-150px;" data-speed="0.3"></div>
+
+    <div class="chapter1-inner">
+
+      <!-- Text -->
+      <div class="chapter-content reveal reveal-left">
+        <div class="chapter-tag">Chapter I</div>
+        <h2 class="chapter-title">The Departure</h2>
+        <div class="chapter-body">
+          <p>
+            Every <span class="glow-word">odyssey</span> begins with a single, irreversible choice.
+            You stand at the edge of the known world, watching the familiar shore recede into mist,
+            understanding that nothing will ever look quite the same again.
+          </p>
+          <p>
+            It is not courage that propels the explorer — it is an <em>irresistible curiosity</em>,
+            a gravitational pull toward what lies beyond the map's edge, where cartographers once
+            wrote their most honest confession: <em>here be dragons.</em>
+          </p>
+          <p>
+            The ship cuts through darkness. The stars above are not guides — they are
+            <span class="glow-word">destinations</span>. Each one a world with its own ocean,
+            its own silence, its own unreachable depth.
+          </p>
+        </div>
+      </div>
+
+      <!-- Planet visual -->
+      <div class="planet-container reveal reveal-right reveal-delay-2">
+        <div class="planet planet-earth">
+          <div class="planet-ring"></div>
+        </div>
+        <div class="chapter-num">I</div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ─── QUOTE INTERLUDE ─── -->
+  <div class="quote-section" data-chapter="Interlude">
+    <div class="quote-inner">
+      <span class="quote-mark reveal">"</span>
+      <p class="quote-text reveal reveal-delay-1">
+        We shall not cease from <span class="highlight">exploration</span>, and the end of all
+        our exploring will be to arrive where we started and know the place for the
+        <span class="highlight">first time.</span>
+      </p>
+      <p class="quote-author reveal reveal-delay-2">— T.S. Eliot, Four Quartets</p>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════
+       CHAPTER II — THE VOID
+  ════════════════════════════════════ -->
+  <section id="chapter2" data-chapter="Chapter II — The Void">
+    <div class="chapter-header">Chapter Two</div>
+    <div class="parallax-orb orb-pink" style="width:600px;height:600px;top:20%;left:-200px;" data-speed="0.2"></div>
+
+    <div style="max-width:1200px;width:100%;margin:0 auto;">
+
+      <!-- Intro text -->
+      <div class="chapter-content reveal" style="margin-bottom:60px;max-width:700px;">
+        <div class="chapter-tag">Chapter II</div>
+        <h2 class="chapter-title">The Void</h2>
+        <div class="chapter-body">
+          <p>
+            Between worlds, there is only silence. Not the silence of sleep, but of
+            <em>profound waiting</em> — a silence so complete it becomes its own sound.
+            Here, in the negative space between stars, the traveler discovers something unexpected.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3-card grid -->
+      <div class="chapter2-grid">
+
+        <div class="void-card reveal reveal-delay-1">
+          <div class="card-num">001</div>
+          <div class="card-visual"><div class="nebula-blob blob-1"></div></div>
+          <div class="card-label">
+            <h3>Solitude</h3>
+            <p>The profound gift of absolute aloneness — when the self becomes its own universe.</p>
+          </div>
+        </div>
+
+        <div class="void-card reveal reveal-delay-2">
+          <div class="card-num">002</div>
+          <div class="card-visual"><div class="nebula-blob blob-2"></div></div>
+          <div class="card-label">
+            <h3>Longing</h3>
+            <p>Distance transforms memory into mythology. Every home becomes a legend.</p>
+          </div>
+        </div>
+
+        <div class="void-card reveal reveal-delay-3">
+          <div class="card-num">003</div>
+          <div class="card-visual"><div class="nebula-blob blob-3"></div></div>
+          <div class="card-label">
+            <h3>Wonder</h3>
+            <p>When explanation fails, awe rushes in to fill the vacuum — the purest form of knowing.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ════════════════════════════════════
+       CHAPTER III — REVELATION
+  ════════════════════════════════════ -->
+  <section id="chapter3" data-chapter="Chapter III — Revelation">
+    <div class="chapter-header">Chapter Three</div>
+    <div class="parallax-orb orb-gold" style="width:500px;height:500px;bottom:10%;right:-150px;" data-speed="0.25"></div>
+
+    <div class="chapter3-inner">
+
+      <!-- Timeline -->
+      <div class="timeline">
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <div><div class="timeline-dot"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-year">Year One</div>
+            <div class="timeline-title">First Contact</div>
+            <p class="timeline-text">
+              The signal arrives at 03:47 station time. Fourteen seconds of structured noise —
+              impossible to explain, impossible to ignore.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-2">
+          <div><div class="timeline-dot"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-year">Year Three</div>
+            <div class="timeline-title">The Translation</div>
+            <p class="timeline-text">
+              Mathematics transcends language. The pattern resolves into coordinates —
+              a rendezvous written in the grammar of physics itself.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-3">
+          <div><div class="timeline-dot"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-year">Year Seven</div>
+            <div class="timeline-title">Arrival</div>
+            <p class="timeline-text">
+              What we find is not alien. It is ancient. It is a mirror held at an angle
+              we had never before imagined possible.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-4">
+          <div><div class="timeline-dot"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-year">Year Nine</div>
+            <div class="timeline-title">Understanding</div>
+            <p class="timeline-text">
+              Revelation is not a single moment. It is a tide — arriving in waves,
+              each one reaching further up the shore than the last.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Stats + body text -->
+      <div class="revelation-text">
+        <div class="chapter-tag reveal">Chapter III</div>
+        <h2 class="chapter-title reveal reveal-delay-1">The Revelation</h2>
+        <span class="big-stat reveal reveal-delay-2" id="counter-num">0</span>
+        <span class="stat-label reveal reveal-delay-2">Light years from home</span>
+        <div class="chapter-body reveal reveal-delay-3">
+          <p>
+            Every great revelation carries within it a kind of grief — the irreversible loss of
+            the simpler world that came before understanding. To see clearly is to be changed,
+            and change is a kind of <em>death of the self</em> that came before.
+          </p>
+          <p>
+            Yet in this dissolution, something larger crystallizes. The traveler discovers that
+            the question itself was the destination all along — that
+            <span class="glow-word">curiosity</span> is not a tool for finding answers,
+            but a way of <em>being alive</em>.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════
+       FINALE — THE RETURN
+  ════════════════════════════════════ -->
+  <section id="finale" data-chapter="Chapter IV — Return">
+    <div class="parallax-orb orb-teal" style="width:800px;height:800px;top:-200px;left:50%;transform:translateX(-50%);" data-speed="0.1"></div>
+
+    <p class="finale-pre reveal">The End &amp; The Beginning</p>
+    <h2 class="finale-title reveal reveal-delay-1">Begin<br>Again</h2>
+    <p class="finale-sub reveal reveal-delay-2">
+      Every return is itself a departure. The horizon does not end — it simply bends,
+      leading you back to where you must have always been going.
+    </p>
+    <div class="cta-group reveal reveal-delay-3">
+      <a href="#hero"     class="cta-primary">↑ Return to Start</a>
+      <a href="#chapter1" class="cta-secondary">Chapter I</a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <p>ODYSSEY — An Interactive Narrative</p>
+    <p>Scroll to explore the story</p>
+    <p>&copy; 2026</p>
+  </footer>
+
+  <!-- JavaScript (deferred so DOM is ready) -->
+  <script src="main.js" defer></script>
+
+</body>
+</html>
